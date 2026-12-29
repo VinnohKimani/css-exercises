@@ -1,1 +1,13 @@
 /* Add CSS Styling */
+.click-me{
+    font-family: Helvetica, 'Times New Roman',sans-serif;
+    border: solid;
+    border-color: gray;
+    border-radius: 3px;
+    background-color: black;
+    color: white;   
+}
+.click-me.no{
+    background-color: yellow;
+    color: black;
+}
