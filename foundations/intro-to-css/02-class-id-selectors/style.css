@@ -1,1 +1,17 @@
 /* Add CSS Styling */
+.odd-numbers{
+    background-color: pink;
+    font-family: Verdana, DejaVu SansDejaVu Sans, sans-serif;
+}
+.odd-numbers.cooler{
+    font-size: 24px;
+}
+#number-two{
+    font-size: 36px;
+    color: blue;
+}
+#number-four{
+    background-color: rgb(127, 235, 127);
+    font-size: 24px;
+    font: bold;
+}
